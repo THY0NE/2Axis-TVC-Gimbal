@@ -1,10 +1,10 @@
-##CAD
+## CAD
 SolidWorks mechanical models and assemblies
 
-##Contents
+## Contents
 -Parts
 -Assemblies
 -Exports
 
-##Curent Status 
+## Curent Status 
 Designs still being initialized
