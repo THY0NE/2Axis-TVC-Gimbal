@@ -161,3 +161,104 @@ While awaiting the battery holder:
 Next major milestone: Successfully command one MG90S servo using the ESP32 and an independent power source.
 Overall status: Early prototype development. Embedded communication has been demonstrated, but the complete TVC system has not yet been assembled or tested.
 
+
+## Day 11: C++ Fundamentals
+December 21, 2026
+Objective: Continue developing embedded programming skills.
+Work completed:
+
+- Practiced introductory C++ concepts.
+- Continued learning programming syntax and logic.
+- Ordered the four-AA battery holder.
+- Established plans to continue SolidWorks development.
+Result: Programming fundamentals progressed. Servo hardware testing remained pending.
+
+
+## Day 12: Mechanical Design Planning
+December 22, 2026
+Objective: Develop the mechanical architecture of the two-axis gimbal.
+Work completed:
+
+- Explored a concentric inner-and-outer gimbal configuration.
+- Established the basic nozzle and support-frame concept.
+- Discussed servo mounting and rotational-axis alignment.
+- Identified the need to design purchased components into the assembly before finalizing custom geometry.
+Design considerations:
+
+- Rotational clearance
+- Mounting accessibility
+- Servo output-shaft loading
+- 3D-printing tolerances
+- Assembly feasibility
+Result: Preliminary mechanical architecture developed. Full assembly validation pending.
+
+
+## Day 13: Mechanical Dimensions and C++ Progress
+December 23, 2026
+Objective: Establish preliminary mechanical dimensions and continue programming development.
+Work completed:
+
+- Confirmed access to a Snapmaker U1 printer with a reported 270 × 270 mm print area.
+- Continued developing nozzle and gimbal dimensions.
+- Established a preliminary nozzle length of 60 mm.
+- Selected a preliminary nozzle outside diameter of approximately 30.5 mm.
+- Discussed an outer gimbal outside diameter of approximately 40.6 mm.
+- Considered printing the base, supports, gimbals, and nozzle separately.
+- Progressed through for and while loops in C++.
+Challenges:
+
+- Mechanical clearances remained unverified.
+- Required assembly dimensions were not finalized.
+- Needed to transition from programming tutorials to independent implementation.
+Result: Initial dimensions and programming fundamentals established. Further design validation required.
+
+
+## Day 14: Servo Angle Validation
+December 24, 2026
+Objective: Develop C++ logic for validating servo commands.
+Work completed:
+
+- Practiced nested if/else statements.
+- Used logical AND to validate an allowed angle range.
+- Corrected comparisons to include boundary values.
+- Distinguished requested servo angles from previously commanded angles.
+- Practiced integer variables and serial input handling.
+- Investigated Serial.parseInt() and Serial.available().
+- Developed preliminary logic to accept or reject requested servo angles.
+Validation requirements:
+Input	Expected Result
+74°	Invalid
+75°	Valid
+90°	Valid
+105°	Valid
+106°	Invalid
+
+Problems encountered:
+
+- Initially used incorrect logical operators.
+- Confused commanded servo positions with physical position measurements.
+- Called serial input functions redundantly.
+- Needed to correct variable types and execution order.
+Result: Basic validation logic developed. Firmware compilation and physical testing remain pending.
+
+Completed
+
+- ESP32 development environment configured
+- LED blinking successfully tested
+- Serial communication verified
+- GitHub repository established
+- Initial servo CAD model created
+- Preliminary gimbal architecture developed
+- Servo power approach selected
+- Basic C++ angle-validation logic developed
+Remaining
+
+- Verify angle-validation firmware on ESP32
+- Test MG90S servo actuation
+- Integrate MPU6050
+- Develop Python telemetry
+- Complete mechanical assembly
+- Manufacture and assemble components
+- Attempt feedback control
+
+
