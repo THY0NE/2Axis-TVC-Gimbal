@@ -21,7 +21,7 @@ Software:
 - Python for future telemetry visualization
 
 
-## 2. Days 1–4: Engineering Fundamentals
+## Days 1–4: Engineering Fundamentals
 Completed:
 
 - Selected the initial electronics.
@@ -41,7 +41,7 @@ Key lessons:
 Status: Foundational understanding established.
 
 
-## 3. Days 5–6: ESP32 Setup and Hardware Testing
+## Days 5–6: ESP32 Setup and Hardware Testing
 Completed:
 
 - Received electronics.
@@ -57,7 +57,7 @@ Result: PASS
 Engineering lesson: Hardware wiring and polarity must be verified before assuming firmware is faulty.
 
 
-## 4. Days 7–8: Serial Communication and CAD
+## Days 7–8: Serial Communication and CAD
 Completed:
 
 - Initialized serial communication in firmware.
@@ -73,7 +73,7 @@ Mechanical progress:
 - Physical dimensional accuracy still requires verification.
 
 
-## 5. Day 9: GitHub and Documentation
+## Day 9: GitHub and Documentation
 Completed:
 
 - Created the GitHub repository.
@@ -86,7 +86,7 @@ Result: Initial project organization and documentation established.
 Engineering lesson: Maintain version-controlled evidence of technical development rather than relying exclusively on descriptions of completed work.
 
 
-## 6. Day 10: Servo Power Planning
+## Day 10: Servo Power Planning
 Completed:
 
 - Evaluated external servo power options.
