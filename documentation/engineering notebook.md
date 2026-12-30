@@ -354,7 +354,7 @@ Troubleshooting performed:
 Initial Movement Test
 Commanded the servo through a 90° → 180° → 90° sequence.
 Observation: Servo responded, but appeared to stop short of the commanded 180° position.
-Decision: Avoid extreme travel commands and focus on the smaller operating range required for V1.
+Decision: Avoid extreme travel commands and focus on the smaller operating range required for V1
 Final Movement Test
 Command sequence:
 
@@ -387,8 +387,8 @@ Engineering Lessons
 
 ## Day 20: December 30, 2026
 Independent Dual-Servo Integration
-Objective: Verify that two MG90S servos can be controlled independently while connected to the same ESP32.
-Hardware
+Objective: Verify that two MG90S servos can be controlled independently while connected to the same ESP32
+hardware
 
 - ESP32 development board
 - Two MG90S metal-gear servos
