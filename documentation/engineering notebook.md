@@ -120,17 +120,10 @@ Completed
 - [x] Initial servo power plan
 In Progress
 
-- [ ] Servo-control programming
-- [ ] Mechanical assembly design
-- [ ] Servo power implementation
-Not Started or Not Verified
-
-- [ ] First servo actuation
-- [ ] MPU6050 I²C communication
-- [ ] Accelerometer and gyroscope readings
-- [ ] Python serial telemetry
-- [ ] Complementary filter
-- [ ] PID controller
+- [x] Servo-control programming
+- [x] Mechanical assembly design
+- [x] Servo power implementation
+- [x] First servo actuation
 - [ ] Complete gimbal assembly
 - [ ] Mechanical manufacturing
 - [ ] Integrated system testing
