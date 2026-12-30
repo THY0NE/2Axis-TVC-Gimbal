@@ -262,3 +262,126 @@ Remaining
 - Attempt feedback control
 
 
+## Day 15: December 25
+Holiday break
+Work Completed: did absolutly nothing towards the project
+
+
+Day 16: December 26
+Holiday Break
+Objective: No scheduled technical milestone.
+Work Completed: No significant project work recorded.
+Result: Development paused.
+
+
+## Day 17: December 27
+Firmware Testing and Mechanical Design
+Objective: Verify servo-angle validation and continue developing the gimbal assembly.
+Work Completed:
+
+- Reported successful testing of the angle-validation firmware.
+- Continued SolidWorks development.
+- Worked on the base and support-post geometry.
+- Identified that the original post spacing was insufficient for the outer gimbal.
+- Revised the support layout to position the gimbal between the posts.
+Problems Encountered:
+
+- Initial post locations placed the supports inside the outer gimbal.
+- Previous spacing assumptions did not match the actual modeled geometry.
+Result: Firmware validation reported successful; mechanical layout improved.
+Lessons Learned:
+
+- Assembly dimensions must be based on actual component geometry.
+- CAD parts should be evaluated together rather than independently.
+
+
+## Day 18: December 28
+Outer Gimbal Assembly Validation
+Objective: Establish and verify outer-gimbal movement within the support structure.
+Work Completed:
+
+- Modeled the base and vertical support posts.
+- Positioned the outer gimbal between the supports.
+- Applied SolidWorks assembly mates.
+- Verified alignment of the pivot holes.
+- Demonstrated rotational movement.
+- Reported no interference during the modeled motion.
+Result: PASS
+The preliminary outer-gimbal assembly moved successfully in SolidWorks.
+Remaining Verification:
+
+- Confirm full ±15° motion limits.
+- Validate servo shaft and mounting alignment.
+- Verify manufacturing clearances.
+- Integrate the inner gimbal.
+Lessons Learned:
+
+- Assembly mates help verify intended motion.
+- Mechanical clearance and pivot alignment must be checked before manufacturing.
+
+
+## Day 19: December 29
+First MG90S Servo Actuation
+Objective: Demonstrate servo movement using ESP32 firmware and an independent power source.
+Hardware:
+
+- ESP32 development board
+- MG90S servo
+- Four-AA battery holder
+- Breadboard
+- Jumper wires
+- USB-C cable
+Software:
+
+- C++
+- PlatformIO
+- ESP32Servo library
+Test Setup
+
+- Servo signal connected to GPIO25.
+- ESP32 powered through USB.
+- Servo powered independently through the battery holder.
+- Shared ground established between the ESP32 and battery supply.
+Initial Failure
+The servo initially showed no movement.
+Troubleshooting performed:
+
+1. Reviewed firmware structure.
+2. Investigated wiring connections.
+3. Considered possible servo failure.
+4. Identified that the battery holder was switched OFF.
+5. Enabled battery power and repeated testing.
+Initial Movement Test
+Commanded the servo through a 90° → 180° → 90° sequence.
+Observation: Servo responded, but appeared to stop short of the commanded 180° position.
+Decision: Avoid extreme travel commands and focus on the smaller operating range required for V1.
+Final Movement Test
+Command sequence:
+
+1. 90°
+2. 75°
+3. 90°
+4. 105°
+5. 90°
+Approximately one second was allowed between commands.
+Observed Results:
+
+- Servo moved in both directions.
+- Servo returned consistently to neutral.
+- No excessive buzzing or vibration was observed.
+- Repeated movement was successful.
+Result: PASS
+Limitations
+
+- Actual angular accuracy was not independently measured.
+- Battery voltage was not measured.
+- Servo was tested without mechanical loading.
+- Second servo was not yet tested.
+Engineering Lessons
+
+1. Verify power before assuming a component is defective.
+2. Test components independently before system integration.
+3. Avoid unnecessary extreme actuator commands.
+4. Separate commanded angles from actual measured angles.
+5. Document failures and their root causes.
+
