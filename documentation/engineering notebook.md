@@ -384,3 +384,49 @@ Engineering Lessons
 4. Separate commanded angles from actual measured angles.
 5. Document failures and their root causes.
 
+
+## Day 20: December 30, 2026
+Independent Dual-Servo Integration
+Objective: Verify that two MG90S servos can be controlled independently while connected to the same ESP32.
+Hardware
+
+- ESP32 development board
+- Two MG90S metal-gear servos
+- Four-AA battery holder
+- Breadboard and jumper wires
+- USB-C connection to laptop
+  
+Software
+
+- C++
+- PlatformIO
+- ESP32Servo library
+Test Configuration
+
+- Servo 1 signal: GPIO25
+- Servo 2 signal: GPIO32
+- ESP32 powered through USB
+- Servos powered through an external battery pack
+- Shared electrical ground
+  
+Test Procedure
+
+1. Initialized both servos at 90°.
+2. Commanded Servo 1 through 75°, 90°, and 105° while Servo 2 remained at neutral.
+3. Returned Servo 1 to neutral.
+4. Commanded Servo 2 through 75°, 90°, and 105° while Servo 1 remained at neutral.
+5. Observed actuator responses.
+
+- Both servos responded to their respective commands.
+- Independent movement was demonstrated while both servos were connected.
+- Each servo could be commanded while the other remained at neutral.
+- ESP32 successfully controlled two actuator channels.
+
+Engineering Lessons
+
+1. Independent actuator testing helps isolate faults.
+2. Successful two-channel control does not establish synchronized movement.
+3. Commanded servo positions must be distinguished from measured positions.
+4. Physical testing is necessary to verify actuator performance under load.
+
+
