@@ -363,20 +363,19 @@ Command sequence:
 3. 90°
 4. 105°
 5. 90°
-Approximately one second was allowed between commands.
-Observed Results:
+One second was allotted between each angle
 
 - Servo moved in both directions.
 - Servo returned consistently to neutral.
 - No excessive buzzing or vibration was observed.
 - Repeated movement was successful.
-Result: PASS
 Limitations
 
 - Actual angular accuracy was not independently measured.
 - Battery voltage was not measured.
 - Servo was tested without mechanical loading.
 - Second servo was not yet tested.
+
 Engineering Lessons
 
 1. Verify power before assuming a component is defective.
